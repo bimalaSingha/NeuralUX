@@ -1,8 +1,6 @@
 # Getting Started with Create React App: NeuralUX
 
-NeuralUX is a cutting-edge web application designed to showcase modern UI/UX design trends inspired by AI. This project focuses on providing an intuitive and visually appealing user interface while maintaining responsiveness, accessibility, and customization flexibility.
-
-> **Note:** This project was previously named **Chat-AI-UIUX**, but it has been renamed as **NeuralUX** to better reflect its focus on UI/UX rather than AI functionalities.
+NeuralUX is a web application designed to showcase modern UI/UX design trends inspired by AI. This project focuses on providing an intuitive and visually appealing user interface while maintaining responsiveness, accessibility, and customization flexibility.
 
 ## **Live Demo 🌐**
 👉 [NeuralUX Live Website](https://neuralux.netlify.app)
@@ -24,8 +22,8 @@ To include these UI components in your project, follow these steps:
 
 **Clone the Repository**:
 ```
- git clone https://github.com/BS-02/Chat-AI-UIUX.git
- cd Chat-AI-UIUX
+ git clone https://github.com/BS-02/NeuralUX.git 
+ cd NeuralUX
 ```
   
 **Install Dependencies**:
